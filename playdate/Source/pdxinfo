@@ -1,0 +1,7 @@
+name=Flight Club
+author=Dan Burton (original), Playdate port
+description=Cross-country gliding: ride thermals under the clouds and race paragliders, hang gliders and sailplanes round a 49 km triangle. After Dan Burton's Flight Club (GPL v2).
+bundleID=com.arealjim.flightclub
+version=1.0
+buildNumber=1
+imagePath=images

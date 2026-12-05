@@ -2,6 +2,8 @@
 
 <p align="center"><b>An arcade-style 3D gliding simulator</b></p>
 
+> **Playdate version:** a C port for the Playdate handheld lives in [`playdate/`](playdate/README.md), with a ready-to-sideload build in [`playdate/dist/`](playdate/dist/).
+
 <p align="center">
 <img src="https://raw.github.com/Wingman4l7/flightclub/master/screenshot_v3_02_09.png" alt="from v3_02_09"/>
 </p>

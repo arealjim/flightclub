@@ -1,0 +1,5 @@
+build/
+build-test
+FlightClub.pdx/
+Source/pdex.*
+*.dSYM/
